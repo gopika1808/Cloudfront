@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secure & Fast Website</title>
+  <link rel="stylesheet" href="/assets/styles.v1.css">
+</head>
+<body>
+  <nav><a href="/">Home</a> <a href="/about/">About</a></nav>
+  <main>
+    <h1>Secure &amp; Fast Website</h1>
+    <p>Served from a private Amazon S3 bucket through CloudFront.</p>
+    <h2>How this page reached you</h2>
+    <table>
+      <tr><th>Edge location</th><td id="pop">checking…</td></tr>
+      <tr><th>Cache result</th><td id="cache">checking…</td></tr>
+      <tr><th>Age in cache (seconds)</th><td id="age">checking…</td></tr>
+      <tr><th>Round trip</th><td id="rtt">checking…</td></tr>
+    </table>
+    <button id="again" type="button">Measure again</button>
+    <script src="/assets/app.v1.js" defer></script>
+  </main>
+</body>
+</html>
